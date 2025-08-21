@@ -1,0 +1,23 @@
+url: ""
+baseurl: ""
+title: "[JF.org] ファビコンテスト"
+
+source: source
+destination: public
+
+collections:
+  tests:
+    output: true
+
+defaults:
+- scope:
+    path: ""
+    type: "tests"
+  values:
+    layout: "test"
+    permalink: "/:name:output_ext"
+- scope:
+    path: ""
+    type: "posts"
+  values:
+    layout: "post"

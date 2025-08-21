@@ -1,0 +1,29 @@
+---
+layout: default
+title: ホーム
+---
+<p>このテストは ICO ファビコンファイルに含まれる画像サイズや <code>&lt;link&gt;</code> 要素の <code>sizes</code> 属性が、SVG ファビコンの読み込みや表示に与える影響を確認するためのものです。<a href="#tests">テスト一覧</a>より各テストをさまざまな Web ブラウザで開いて、どちらのファビコンがブラウザのタブに表示されるかを見てみましょう。</p>
+<h2>ファビコンみほん</h2>
+<ul class="note">
+  <li><img alt=".svg" class="favicon" src="/assets/favicon-svg-source.svg" width="24" height="24"> … SVG ファビコン</li>
+  <li><img alt=".ico" class="favicon" src="/assets/favicon-ico-source.svg" width="24" height="24"> … ICO ファビコン</li>
+</ul>
+<h2 id="tests">テスト一覧</h2>
+{%- assign tests = site.tests | sort: "testid" %}
+<ol>
+  {%- for test in tests %}
+  <li><a href="{{ test.url }}" target="t{{ test.testid | pad0 }}">{{ test.title }}</a></li>
+  {%- endfor %}
+</ol>
+<h2>注意事項など</h2>
+<ul>
+  <li>ICO ファビコンはテストごとに別のファイルですが、SVG ファビコンは（番外編を除く）すべてのテストページにおいて共通で、その内容は次のとおりです:
+    <table>
+      <tr> <th scope="row">ファイル名（パス）</th> <td>/icons/<b>favicon.svg</b></td> </tr>
+      <tr> <th scope="row"><code>sizes</code> 属性</th> <td>あり（<code>any</code>）</td> </tr>
+      <tr> <th scope="row">ダークモード対応</th> <td>あり</td> </tr>
+    </table>
+  </li>
+  <li>どのページからも明示的には指定されていませんが、ドキュメントルートには 32x32 の favicon.ico および 180x180 の apple-touch-icon.png が置かれています。</li>
+  <li>並べて比較しやすいよう、各テストはすべて別タブで開くようにしてあります。またテストごとにひとつのタブを占有します（同じテストが複数のタブを開くことはない）。</li>
+</ul>

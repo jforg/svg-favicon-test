@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light dark;
+  font-family: sans-serif;
+}
+body {
+  margin-block: 2rem 4rem;
+  margin-inline: auto;
+  max-width: 40em;
+  width: 90%;
+  line-height: 2;
+}
+h1 {
+  font-size: 150%;
+}
+h2 {
+  margin-block: 3rem 0;
+  font-size: 120%;
+}
+object {
+  vertical-align: bottom;
+}
+ul, ol {
+  padding-inline-start: 2rem;
+}
+pre {
+  text-wrap-mode: wrap;
+  white-space-collapse: preserve;
+}
+pre, code {
+  font-family: ui-monospace, monospace;
+}
+table {
+  margin-block: 1rem;
+  border-collapse: collapse;
+}
+th {
+  padding-block: .375rem;
+  padding-inline: .25rem 1rem;
+  text-align: left;
+}
+td {
+  padding-block: .375rem;
+  padding-inline: .25rem;
+}
+th, td {
+  border-block: 1px solid #757575;
+
+  @media (prefers-color-scheme: dark) {
+    border-block-color: #898989;
+  }
+}
+
+.note {
+  padding-inline-start: .25rem;
+}
+.note li {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  margin-inline-end: 1rem;
+  list-style-type: none;
+  vertical-align: bottom;
+}
+.favicon {
+  border: 1px solid #757575;
+  border-radius: 50%;
+
+  @media (prefers-color-scheme: dark) {
+    border-color: #898989;
+  }
+}
