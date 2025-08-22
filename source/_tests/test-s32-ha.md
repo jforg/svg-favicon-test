@@ -6,4 +6,8 @@ sizes: 32x32
 attrs:
   summary: あり
   value: 32x32
+results:
+  firefox: svg
+  chrome: svg
+  safari: svg
 ---

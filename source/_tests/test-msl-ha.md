@@ -6,4 +6,8 @@ sizes: 16x16, 48x48
 attrs:
   summary: あり（全サイズを列挙）
   value: 16x16 48x48
+results:
+  firefox: svg
+  chrome: svg *
+  safari: svg
 ---

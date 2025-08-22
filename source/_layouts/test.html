@@ -7,3 +7,18 @@ layout: default
   <tr> <th scope="row">アイコンサイズ</th> <td>{{ page.sizes }}</td> </tr>
   <tr> <th scope="row"><code>sizes</code> 属性</th> <td>{{ page.attrs.summary }}</td> </tr>
 </table>
+<p>また各ブラウザで表示されるファビコンの結果は次のとおりです（このとおりにならない場合はデベロッパーツールでキャッシュを無効にして再読み込みすると解決するはずです）:</p>
+<table>
+  {%- for row in page.results %}
+  <tr>
+    {%- assign browser = row[0] | capitalize %}
+    {%- assign favicon = row[1] | slice: 0, 3 %}
+    {%- assign notice = row[1] | slice: -1 %}
+    <th scope="row">{{ browser }}</th>
+    <td>
+      <img alt="" class="favicon" src="/assets/favicon-{{ favicon }}-source.svg" width="24" height="24">
+      {{ favicon | upcase }}
+      {% if notice == "*" %}<small>※ ICO へのリクエストも発生</small>{% endif %}</td>
+  </tr>
+  {%- endfor %}
+</table>

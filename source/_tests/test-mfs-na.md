@@ -5,4 +5,8 @@ icon: favicon-mfs-na.ico
 sizes: 16x16, 32x32, 48x48
 attrs:
   summary: なし
+results:
+  firefox: svg
+  chrome: ico
+  safari: ico
 ---

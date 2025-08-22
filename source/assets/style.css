@@ -33,37 +33,38 @@ table {
   margin-block: 1rem;
   border-collapse: collapse;
 }
-th {
-  padding-block: .375rem;
-  padding-inline: .25rem 1rem;
-  text-align: left;
-}
-td {
+th, td {
   padding-block: .375rem;
   padding-inline: .25rem;
-}
-th, td {
   border-block: 1px solid #757575;
 
   @media (prefers-color-scheme: dark) {
     border-block-color: #898989;
   }
 }
-
-.note {
-  padding-inline-start: .25rem;
+th {
+  padding-inline-end: 1rem;
+  text-align: left;
 }
-.note li {
-  display: inline-flex;
-  align-items: center;
-  gap: .25rem;
-  margin-inline-end: 1rem;
+td > small {
+  margin-inline-start: .5rem;
+}
+
+.sample {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 11.25em);
+  gap: 0 1rem;
+  padding-inline-start: .25rem;
   list-style-type: none;
-  vertical-align: bottom;
 }
 .favicon {
-  border: 1px solid #757575;
+  border: 1px solid Canvas;
   border-radius: 50%;
+  vertical-align: calc((1ex - 1ch) - (26px - 1em) / 2);
+
+  td > & {
+    margin-inline-end: .125em;
+  }
 
   @media (prefers-color-scheme: dark) {
     border-color: #898989;
