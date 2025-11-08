@@ -1,5 +1,6 @@
 :root {
   color-scheme: light dark;
+  scroll-behavior: smooth;
   font-family: sans-serif;
 }
 body {
@@ -60,7 +61,7 @@ td > small {
 .favicon {
   border: 1px solid Canvas;
   border-radius: 50%;
-  vertical-align: calc((1ex - 1ch) - (26px - 1em) / 2);
+  vertical-align: calc((1cap - 26px) / 2);
 
   td > & {
     margin-inline-end: .125em;
